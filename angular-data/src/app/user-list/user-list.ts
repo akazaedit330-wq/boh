@@ -12,3 +12,5 @@ export class UserList {
     this.names = ['Ari', 'Carlos', 'Felipe', 'Nate']; // lo riempiamo
   }
 }
+
+
